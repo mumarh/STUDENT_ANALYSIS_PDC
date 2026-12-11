@@ -1,0 +1,31 @@
+Total students: 10000000
+Overall average: 59.4010
+Highest mark: 100, Roll: 39011, Subject: Mathematics
+Lowest mark: 0, Roll: 24, Subject: Physics
+Overall passed: 3109962
+Overall failed: 6890038
+Subject averages:
+  Mathematics: 59.3998
+  Physics: 59.4043
+  Programming: 59.4009
+  Data Structures: 59.4043
+  English: 59.3958
+Subject pass rates:
+  Mathematics: 79.19%
+  Physics: 79.19%
+  Programming: 79.17%
+  Data Structures: 79.17%
+  English: 79.16%
+Top 10 students (total out of 500):
+   1. Roll: 771682, Total: 431
+   2. Roll: 5203033, Total: 428
+   3. Roll: 1085165, Total: 427
+   4. Roll: 9759834, Total: 425
+   5. Roll: 747569, Total: 424
+   6. Roll: 1550573, Total: 424
+   7. Roll: 4223787, Total: 424
+   8. Roll: 6071690, Total: 424
+   9. Roll: 7156271, Total: 424
+  10. Roll: 8623054, Total: 424
+Read time: 1.230816 seconds
+Analysis time: 0.080678 seconds
